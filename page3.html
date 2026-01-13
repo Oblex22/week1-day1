@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY Third Web Page</title>
+</head>
+
+<body>
+    <!----container to warp everything---->
+    <div class="container">
+        <!----Brand of Web Site---->
+        <header>My Web Site Brand</header>
+        <!----Main Navigation---->
+        <nav>
+            <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li> <a href="page2.html">About</a></li>
+                <li>Gallery</a></li>
+                <li><a href="page3.html">Contact</a></li>
+            </ul><!----End of Main Navigation---->
+        </nav>
+        <!----Main Content---->
+        <main>
+        <h1>My Third heading</h1>
+        <p>my Third Paragraph</p>
+        <img src="images/sled.jpeg" alt="Central Park Sledding" width="500">
+        <form action="/signup" method="post">
+            <fieldset>
+                <legend>User personal information</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="user_name" required><br><br>
+                <label for="email">Email:</label>       
+                <input type="email" id="email" name="user_email" required><br><br>
+                <input type="submit" value="Sign Up">
+                <label>Enter your phone number:</label>
+                <input type="tel" id="phone" name="user_phone" required><br><br>
+                <br> <label>Select your gender:</label>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>          
+                <input type="radio" id="female" name="gender" value="
+female">
+                <label for="female">Female</label><br><br>              
+                <br><label>How should we contact you?</label>
+                <select name="contact_method" id="contact_method">
+                    <option value="email">Email</option>
+                    <option value="phone">Phone</option>
+                </select>
+                <br> 
+                <br>
+                Tell us the reeason for your visit today:<br>
+                <textarea name="reason" id="reason" rows="4" cols="50"></textarea>
+                <br> 
+                <input type="submit" value="sign-up">
+
+            </fieldset>
+        </form>
+        </main> <!----End of Main Content---->
+        <!----Footer---->
+        <footer>&copy; Copyright 2026</footer>
+    </div>
+    <!---End of container---->
+
+</body>
+
+</html>
